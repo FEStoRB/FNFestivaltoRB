@@ -54,6 +54,7 @@ Below is a list of all songs currently completed. (Hand authored)
 * David Bowie - Starman
 * David Glen Eisley & Bob Kulick - Sweet Victory
 * Disturbed - The Sound of Silence
+* DMX - X Gon' Give It to Ya
 * DNCE - Cake by the Ocean
 * Doja Cat - Say So
 * DragonForce - Through the Fire and Flames
