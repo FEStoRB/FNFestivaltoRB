@@ -24,6 +24,7 @@ Below is a list of all songs currently completed. (Hand authored)
 ## Songs currently completed:
 * 3 Doors Down - Kryptonite
 * 5 Seconds of Summer - Youngblood
+* Aerosmith - Dream On
 * Alanis Morissette - You Oughta Know
 * Alice Deejay - Better Off Alone
 * Alice in Chains - Would?
