@@ -41,6 +41,7 @@ Below is a list of all songs currently completed. (Hand authored)
 * Billie Eilish - bad guy
 * Billie Eilish - Therefore I Am
 * Black Keys, The - Lonely Boy
+* Black Sabbath - Paranoid
 * blink-182 - Adam's Song
 * blink-182 - All the Small Things
 * Blue Öyster Cult - Godzilla
