@@ -168,6 +168,7 @@ Below is a list of all songs currently completed. (Hand authored)
 * OneRepublic - Counting Stars
 * Outkast - Hey Ya!
 * Panic at the Disco - High Hopes
+* Pantera - Cowboys from Hell
 * Paramore - Ain't It Fun
 * Paramore - Still Into You
 * Pat Benatar - Heartbreaker
