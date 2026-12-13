@@ -68,6 +68,7 @@ Below is a list of all songs currently completed. (Hand authored)
 * Epic Games - Dreamer (RB3 con)
 * Epic Games - Inferno Island (Molten Mix)
 * Epic Games - S.O.M.P.
+* Eric Johnson - Cliffs of Dover
 * Fall Out Boy - Centuries
 * Fall Out Boy - My Songs Know What You Did in the Dark
 * Florence + the Machine - Dog Days Are Over (RB3 con)
